@@ -1,0 +1,154 @@
+/* HEADER mirip desain contoh */
+.app-header{
+  height: 90px;
+  padding: 0 32px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  background:#fff;
+  border-bottom:1px solid #eee;
+  padding: 0 12px;
+
+  font-family: Arial, sans-serif;
+}
+
+.header-left{
+  display:flex;
+  align-items:center;
+  gap:16px;
+}
+
+.logo{
+  height: 60px;
+}
+
+.title-main{
+  font-size:20px;
+  font-weight:600;
+  color:#2f80ed;
+  line-height:1.1;
+  font-family: Arial, sans-serif;
+}
+
+.title-sub{
+  font-size:18px;
+  font-weight:500;
+  color:#2f80ed;
+  line-height:1.1;
+  font-family: Arial, sans-serif;
+}
+
+.header-right{
+  display:flex;
+  align-items:center;
+  gap:16px;
+}
+
+.btn{
+  border:none;
+  padding: 12px 18px;
+  border-radius: 16px;
+  font-size:15px;
+  font-weight:500;
+  cursor:pointer;
+  text-decoration:none;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  color:#fff;
+
+  font-family: Arial, sans-serif;
+}
+
+.btn-primary{ background:#2f80ed; }
+.btn-secondary{ background:#2f80ed; }
+
+.user-box{
+  background:#2f80ed;
+  color:#fff;
+  padding:10px 14px;
+  border-radius:18px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+
+  font-family: Arial, sans-serif;
+}
+
+.user-name{
+  font-weight:600;
+  font-size:14px;
+  text-transform: capitalize;
+}
+
+.user-role{
+  font-size:12px;
+  opacity:.9;
+}
+
+.avatar{
+  width:36px;
+  height:36px;
+  background:#fff;
+  color:#4b93d1;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:18px;
+  text-decoration:none;
+}
+
+.logout-pill{
+  background: rgba(255,255,255,.18);
+  padding:8px 12px;
+  border-radius:14px;
+  color:#fff;
+  text-decoration:none;
+  font-weight:400;
+  font-size:13px;
+
+  font-family: Arial, sans-serif;
+}
+
+/* Dropdown */
+.dropdown{
+  position:relative;
+}
+
+.dropdown-menu{
+  position:absolute;
+  top: 52px;
+  left:0;
+  min-width: 200px;
+  background:#fff;
+  border:1px solid #e9eef6;
+  border-radius:14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+  padding:8px;
+  display:none;
+  z-index:999;
+
+  font-family: Arial, sans-serif;
+}
+
+.dropdown-menu a{
+  display:block;
+  padding:10px 12px;
+  border-radius:10px;
+  text-decoration:none;
+  color:#1f2a37;
+  font-weight:400;
+}
+
+.dropdown-menu a:hover{
+  background:#f3f7ff;
+}
+
+.dropdown-menu.show{
+  display:block;
+}
+
+.stok-menu {
+  margin-left: auto;
+}

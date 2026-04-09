@@ -1,0 +1,365 @@
+/* ===== BASE (semua halaman) ===== */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background: #f4f6f8;
+}
+
+/* =========================================================
+   LOGIN PAGE (pakai <body class="login-page">)
+   ========================================================= */
+body.login-page{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.login-box{
+  background: #ffffff;
+  padding: 30px;
+  width: 320px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.login-box .logo{
+  width: 80px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.login-box .instansi{
+  margin: 0 0 10px 0;
+  line-height: 1.25;
+  font-size: 13px;
+  color: #666;
+  font-weight: 600;
+}
+
+.login-box h2{
+  margin-bottom: 20px;
+}
+
+.login-box input,
+.login-box select{
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.login-box button{
+  width: 100%;
+  padding: 10px;
+  background-color: #007bff;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.login-box button:hover{
+  background-color: #0056b3;
+}
+
+/* =========================================================
+   DASHBOARD PAGE (pakai <body class="dashboard-page">)
+   ========================================================= */
+body.dashboard-page{
+  /* pastikan dashboard tidak ikut flex login */
+  display: block;
+  min-height: 100vh;
+}
+
+/* HEADER */
+.header{
+  background: #000000;
+  height: 60px;
+  padding: 0 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  color: #333; /* teks header default gelap */
+}
+
+.logo-area{
+  display: flex;
+  align-items: center;
+}
+
+.header .logo{
+  height: 45px;
+  margin-right: 10px;
+  width: auto; /* aman agar tidak ketimpa ukuran logo login */
+}
+
+.title{
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+.user-area{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* teks user: "zahra (admin)" */
+.header .user-area span{
+  color: #333;
+  font-weight: 600;
+}
+
+/* tombol logout (biru) */
+.header .user-area a.logout{
+  display: inline-flex;
+  align-items: center;
+
+  background: #007bff;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+.header .user-area a.logout:hover{
+  background: #0056b3;
+}
+
+/* CONTENT */
+.container{
+  padding: 30px;
+}
+
+.menu{
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card{
+  background: #fff;
+  padding: 20px;
+  width: 220px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #333;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  font-weight: bold;
+}
+
+.card:hover{
+  background: #e6f0ff;
+}
+
+/* =========================================================
+   HEADER BARU (mirip contoh gambar)
+   Pakai <header class="app-header"> ... </header>
+   ========================================================= */
+
+.app-header{
+  height: 90px;
+  padding: 0 32px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  background:#ffffff;
+  border-bottom:1px solid #eee;
+}
+
+/* kiri: logo + judul */
+.app-header .header-left{
+  display:flex;
+  align-items:center;
+  gap:16px;
+}
+
+.app-header .logo{
+  height:48px;
+  width:auto;
+}
+
+.app-header .title .title-main{
+  font-size:20px;
+  font-weight:800;
+  color:#2f80ed;
+  line-height:1.1;
+}
+
+.app-header .title .title-sub{
+  font-size:18px;
+  font-weight:700;
+  color:#2f80ed;
+  line-height:1.1;
+}
+
+/* kanan: tombol2 + user box */
+.app-header .header-right{
+  display:flex;
+  align-items:center;
+  gap:16px;
+}
+
+/* button style */
+.app-header .btn{
+  border:none;
+  padding: 12px 18px;
+  border-radius: 16px;
+  font-size:15px;
+  font-weight:700;
+  cursor:pointer;
+  text-decoration:none;
+
+  display:flex;
+  align-items:center;
+  gap:8px;
+
+  color:#fff;
+}
+
+.app-header .btn-primary{ background:#2f80ed; }
+.app-header .btn-secondary{ background:#56a8f5; }
+
+.app-header .user-box{
+  background:#4b93d1;
+  color:#fff;
+  padding:10px 14px;
+  border-radius:18px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.app-header .user-info .user-name{
+  font-weight:800;
+  font-size:14px;
+}
+
+.app-header .user-info .user-role{
+  font-size:12px;
+  opacity:.9;
+}
+
+.app-header .avatar{
+  width:36px;
+  height:36px;
+  background:#fff;
+  color:#4b93d1;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:18px;
+  text-decoration:none;
+}
+
+.app-header .logout-pill{
+  background: rgba(255,255,255,.18);
+  padding:8px 12px;
+  border-radius:14px;
+  color:#fff;
+  text-decoration:none;
+  font-weight:700;
+  font-size:13px;
+}
+
+/* Dropdown */
+.app-header .dropdown{
+  position:relative;
+}
+
+.app-header .dropdown-menu{
+  position:absolute;
+  top: 52px;
+  left:0;
+  min-width: 200px;
+  background:#fff;
+  border:1px solid #e9eef6;
+  border-radius:14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+  padding:8px;
+  display:none;
+  z-index:999;
+}
+
+.app-header .dropdown-menu a{
+  display:flex;
+  padding:10px 12px;
+  border-radius:10px;
+  text-decoration:none;
+  color:#1f2a37;
+  font-weight:600;
+  align-items: center; 
+}
+
+.app-header .dropdown-menu a:hover{
+  background:#f3f7ff;
+}
+
+.app-header .dropdown-menu.show{
+  display:block;
+}
+
+.register-wrapper{
+  display: flex;
+  justify-content: center;   /* tengah halaman */
+  align-items: flex-start;   /* sejajar dari atas */
+  gap: 40px;
+  padding: 40px;
+}
+
+.user-list-box{
+  background: #ffffff;
+  padding: 30px;
+  width: 520px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* tabel khusus list */
+.user-list-box table{
+  margin-top: 15px;
+  border-collapse: collapse;
+  font-size: 14px;
+  width: 100%;
+}
+
+.user-list-box th{
+  background: #f2f2f2;
+}
+
+.user-list-box td,
+.user-list-box th{
+  text-align: center;
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+
+/* responsif: kalau layar kecil, turun ke bawah */
+@media (max-width: 1000px){
+  .register-wrapper{
+    flex-direction: column;
+    align-items: center;
+  }
+  .user-list-box{
+    width: 100%;
+    max-width: 520px;
+  }
+}
